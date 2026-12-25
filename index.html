@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🔥 Ofertas Apple y Samsung del Día | Encuentra las mejores ofertas en Amazon</title>
-    <meta name="description" content="Descubre las ofertas limitadas del día en Samsung Galaxy S26 Ultra, iPhone 15 Pro Max, AirPods y accesorios en Amazon.">
+    <title>Monitores Gaming, 4K y Portátiles | Selección en Amazon</title>
+    <meta name="description" content="Selección destacada de monitores gaming OLED, 4K UHD, curvos ultrawide y extensores portátiles para laptop en Amazon.com.">
     <style>
         * {
             margin: 0;
@@ -34,6 +34,7 @@
             background: rgba(180,140,255,0.4);
             animation: flotar 12s infinite ease-in-out;
             z-index: 0;
+            pointer-events: none;
         }
         @keyframes flotar {
             0% {transform:translateY(0) translateX(0); opacity:0.4;}
@@ -42,7 +43,7 @@
         }
         .bannerOferta {
             animation: neonPulse 2.4s ease-in-out infinite;
-            padding:18px;
+            padding:16px;
             text-align:center;
             border-radius:16px;
             margin-bottom:20px;
@@ -50,14 +51,13 @@
             z-index: 1;
         }
         .bannerOferta h2 {
-            font-size:26px;
+            font-size:20px;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.35);
-            margin-bottom:8px;
+            margin-bottom:4px;
         }
-        .contador {
-            font-size:22px;
-            font-weight:bold;
-            color:#fff;
+        .bannerOferta p {
+            font-size:14px;
+            opacity:0.95;
         }
         header {
             background: linear-gradient(135deg,#7b2cbf,#3a7bff,#5b21b6);
@@ -86,8 +86,8 @@
         }
         .categoria {
             color:#b8a2ff;
-            font-size:24px;
-            margin:30px 0 18px;
+            font-size:22px;
+            margin:34px 0 18px;
             border-left:5px solid #7b2cbf;
             padding-left:14px;
             text-transform:uppercase;
@@ -104,36 +104,51 @@
         }
         .etiquetaDescuento {
             position:absolute;
-            top:12px;
-            right:12px;
-            background:#ff3366;
+            top:14px;
+            right:14px;
+            background:#3a7bff;
             color:white;
-            padding:6px 10px;
+            padding:6px 11px;
             border-radius:8px;
-            font-size:13px;
+            font-size:12px;
             font-weight:bold;
+        }
+        .etiquetaOferta {
+            background:#ff3366;
         }
         .oferta:hover {
             transform:translateY(-5px);
             box-shadow:0 14px 32px rgba(120,90,220,0.3);
         }
         .oferta h2 {
-            font-size:21px;
-            margin-bottom:12px;
+            font-size:20px;
+            margin-bottom:10px;
             color:#fff;
-            padding-right:70px;
+            padding-right:115px;
+            line-height:1.35;
         }
         .oferta p {
             color:#d1d5db;
-            margin-bottom:12px;
+            margin-bottom:10px;
             line-height:1.6;
+        }
+        .specs {
+            font-size:14px;
+            color:#b8c1ec;
         }
         .precio {
             color:#ff9f43;
-            font-size:24px;
+            font-size:20px;
             font-weight:bold;
-            margin:16px 0;
+            margin:14px 0 18px;
             text-shadow:1px 1px 2px rgba(0,0,0,0.2);
+        }
+        .precio span {
+            font-size:14px;
+            font-weight:normal;
+            color:#9ca3af;
+            display:block;
+            margin-top:3px;
         }
         .boton {
             display:inline-block;
@@ -161,6 +176,7 @@
             margin-top:35px;
             font-size:14px;
             color:#d1d5db;
+            line-height:1.6;
         }
     </style>
 </head>
@@ -175,86 +191,111 @@
     <div class="particula" style="width:15px;height:15px;left:70%;top:80%;animation-delay:3s;"></div>
 
     <div class="bannerOferta">
-        <h2>🔥 OFERTA LIMITADA – SOLO HOY 🔥</h2>
-        <div class="contador" id="contador"></div>
+        <h2>✨ Selección de Monitores en Amazon.com</h2>
+        <p>Modelos seleccionados con envío internacional disponible. Revisá el precio final e impuestos en Amazon.</p>
     </div>
+
     <header>
-        <h1>🔥 Ofertas Apple y Samsung del Día</h1>
-        <p>Las mejores ofertas en tecnología directamente en Amazon</p>
+        <h1>🖥️ Mejores Monitores en Amazon</h1>
+        <p>Gaming OLED, 4K UHD, Curvos Ultrawide y Pantallas Portátiles para Laptop</p>
     </header>
+
     <div class="container">
-        <!-- Categoría Samsung -->
-        <h2 class="categoria">🟦 Productos Samsung</h2>
+
+        <!-- Categoría 1: Gaming -->
+        <h2 class="categoria">🎮 Monitores Gaming</h2>
+
         <div class="oferta">
-            <span class="etiquetaDescuento">¡OFERTA!</span>
-            <h2>📱 Samsung Galaxy S26 Ultra Negro 256 GB</h2>
-            <p>El nuevo buque insignia con Galaxy AI, S Pen integrado y cámara avanzada</p>
-            <p class="precio">💸 US$1.144,22 (sujeto a cambios)</p>
-            <a href="PEGA_ENLACE_AFILIADO_S26ULTRA" class="boton" target="_blank" rel="sponsored">👉 Ver en Amazon</a>
+            <span class="etiquetaDescuento etiquetaOferta">-18% OFF</span>
+            <h2>🖥️ AOC Monitor Gaming 27" QHD 240Hz</h2>
+            <p class="specs">Resolución 2560×1440 QHD • 240Hz • Ideal para gaming competitivo fluido.</p>
+            <p class="precio">💸 Referencia: US$ 309,99 <span>(Antes US$ 379,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0GT2JP76J/ref=cm_sw_r_as_gl_apa_gl_i_dl_DTY2469WP8XSPCWY8QZY?linkCode=ml1&tag=ofertasdel0fa-20&linkId=36399e8f95b69880304fc46e111102e6&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
         </div>
+
         <div class="oferta">
-            <span class="etiquetaDescuento">¡OFERTA!</span>
-            <h2>🎧 Samsung Galaxy Buds3 Pro</h2>
-            <p>Auriculares Bluetooth 5.4 con ANC, resistencia al agua, interpretación en tiempo real por IA y sonido Hi‑Fi</p>
-            <p class="precio">💸 US$134,39 (sujeto a cambios)</p>
-            <a href="PEGA_ENLACE_AFILIADO_BUDS3PRO" class="boton" target="_blank" rel="sponsored">👉 Ver en Amazon</a>
+            <span class="etiquetaDescuento etiquetaOferta">-36% OFF</span>
+            <h2>🖥️ KOORUI Monitor Gaming 22" E2212H 120Hz</h2>
+            <p class="specs">Panel VA • Full HD 1080p • 120Hz • FreeSync • Opción económica y compacta.</p>
+            <p class="precio">💸 Referencia: US$ 69,99 <span>(Antes US$ 109,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0HJ5D8YXL/ref=cm_sw_r_as_gl_apa_gl_i_dl_JEZQPSDTN10155G122R4?linkCode=ml1&tag=ofertasdel0fa-20&linkId=b126536caae89a04eff0d9f8e222a73d&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
         </div>
+
         <div class="oferta">
-            <span class="etiquetaDescuento">¡OFERTA!</span>
-            <h2>🔋 Samsung Cargador Inalámbrico para Coche EP‑H5300 Negro</h2>
-            <p>Carga rápida inalámbrica compatible con dispositivos Qi para tu vehículo</p>
-            <p class="precio">💸 US$27,16 (sujeto a cambios)</p>
-            <a href="PEGA_ENLACE_AFILIADO_CARGADOR" class="boton" target="_blank" rel="sponsored">👉 Ver en Amazon</a>
+            <span class="etiquetaDescuento">ULTRAWIDE 34"</span>
+            <h2>🖥️ KTC Monitor Curvo Ultra Ancho 34" UWQHD 180Hz</h2>
+            <p class="specs">Curvatura 1500R • 3440×1440 (21:9) • 180Hz • 1ms MPRT • Adaptive Sync, PIP/PBP, HDMI y DP.</p>
+            <p class="precio">💸 Consultar precio vigente en Amazon <span>(Sujeto a disponibilidad y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0FN2VJ9GJ/ref=cm_sw_r_as_gl_apa_gl_i_dl_40XJ4ZZPC9CCCZPXKV2K?linkCode=ml1&tag=ofertasdel0fa-20&linkId=c09c64524b5551a6eb0e2ec651551520&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
         </div>
-        <!-- Categoría Apple -->
-        <h2 class="categoria">🍎 Productos Apple</h2>
+
         <div class="oferta">
-            <span class="etiquetaDescuento">¡OFERTA!</span>
-            <h2>📱 Apple iPhone 15 Pro Max 256 GB – Blanco Titanio (Bloqueado T‑Mobile, Renewed)</h2>
-            <p>Smartphone de alta gama con procesador A17 Pro y pantalla Super Retina XDR</p>
-            <p class="precio">💸 ARS 917.325,83 (sujeto a cambios y sin envío garantizado)</p>
-            <a href="PEGA_ENLACE_AFILIADO_IPHONE" class="boton" target="_blank" rel="sponsored">👉 Ver en Amazon</a>
+            <span class="etiquetaDescuento etiquetaOferta">-22% OFF</span>
+            <h2>🖥️ Sony INZONE M10S – Monitor Gaming OLED 27" 480Hz</h2>
+            <p class="specs">Panel OLED QHD 1440p • 480Hz • 0.03ms GtG • Compatible con G-SYNC y modo dual 24.5".</p>
+            <p class="precio">💸 Referencia: US$ 698,00 <span>(Antes US$ 899,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0D9R7HCVG/ref=cm_sw_r_as_gl_apa_gl_i_dl_5C9R7F3MJDWJCEWYE0C1?linkCode=ml1&tag=ofertasdel0fa-20&linkId=655f9b57641d0a975bc9adde4c0b170f&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
         </div>
+
+        <!-- Categoría 2: 4K y Productividad -->
+        <h2 class="categoria">💼 Monitores 4K y Productividad</h2>
+
         <div class="oferta">
-            <span class="etiquetaDescuento">¡OFERTA!</span>
-            <h2>🎧 Apple AirPods Pro 3</h2>
-            <p>Auriculares inalámbricos con cancelación activa de ruido y audio espacial</p>
-            <p class="precio">💸 Actualiza el precio desde Amazon</p>
-            <a href="PEGA_ENLACE_AFILIADO_AIRPODSPRO3" class="boton" target="_blank" rel="sponsored">👉 Ver en Amazon</a>
+            <span class="etiquetaDescuento">4K UHD 32"</span>
+            <h2>🖥️ DJiEX Monitor 4K de 32" UHD IPS</h2>
+            <p class="specs">3840×2160p • 60Hz • 97% sRGB • Contraste 4000:1 • HDR10 • HDMI, DisplayPort y soporte VESA.</p>
+            <p class="precio">💸 Referencia: US$ 172,98 <span>(Antes US$ 219,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0G2Y2GHPV/ref=cm_sw_r_as_gl_apa_gl_i_dl_YH6N5H8S8Q0Z7AMTVHG4?linkCode=ml1&tag=ofertasdel0fa-20&linkId=faa8b70e071056dbfc00deba33ddf69d&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
         </div>
+
         <div class="oferta">
-            <span class="etiquetaDescuento">¡OFERTA!</span>
-            <h2>🎧 Apple AirPods Max – Rosa (Reacondicionado Good)</h2>
-            <p>Auriculares de diadema con cancelación activa de ruido y audio espacial</p>
-            <p class="precio">💸 ARS 465.839,76 (sujeto a cambios y sin envío garantizado)</p>
-            <a href="PEGA_ENLACE_AFILIADO_AIRPODSMAX" class="boton" target="_blank" rel="sponsored">👉 Ver en Amazon</a>
+            <span class="etiquetaDescuento">4K USB-C 65W</span>
+            <h2>🖥️ INNOCN Monitor 4K de 27" USB-C HDR400</h2>
+            <p class="specs">Panel IPS • Carga USB-C de 65W (ideal MacBook/Laptop) • 400 nits • Luz azul baja y base ergonómica.</p>
+            <p class="precio">💸 Referencia: US$ 179,98 <span>(Antes US$ 244,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0D7Q7R4PP/ref=cm_sw_r_as_gl_apa_gl_i_dl_R01HXP3AQG04999FTPKE?linkCode=ml1&tag=ofertasdel0fa-20&linkId=a2d8028ddd0f8e655f7039658d6476d5&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
         </div>
+
+        <div class="oferta">
+            <span class="etiquetaDescuento">CURVO + WEBCAM</span>
+            <h2>🖥️ PHILIPS Monitor Curvo 34" UWQHD 100Hz con Webcam</h2>
+            <p class="specs">3440×1440 (21:9) • USB-C 65W PD • Cámara web integrada, altavoces, micrófono y ajuste de altura.</p>
+            <p class="precio">💸 Referencia: US$ 299,99 <span>(Antes US$ 369,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0BQQ7H8TZ/ref=cm_sw_r_as_gl_apa_gl_i_dl_SDWXHM5HCQY6EWEE9NGR?linkCode=ml1&tag=ofertasdel0fa-20&linkId=703a1e1d67aaeb85dfc5356b974f149d&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
+        </div>
+
+        <!-- Categoría 3: Portátiles y Extensores -->
+        <h2 class="categoria">💻 Monitores Portátiles y Extensores</h2>
+
+        <div class="oferta">
+            <span class="etiquetaDescuento">PORTÁTIL 144Hz</span>
+            <h2>💻 ARZOPA Monitor Portátil Gaming 16.1" 144Hz</h2>
+            <p class="specs">1080p FHD • 106% sRGB • HDR • Soporte integrado (Kickstand) ultra delgado.</p>
+            <p class="precio">💸 Consultar precio vigente en Amazon <span>(Sujeto a disponibilidad y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0CH9WTW56/ref=cm_sw_r_as_gl_apa_gl_i_dl_2QSNB5QMDD8TX5AYADE3?linkCode=ml1&tag=ofertasdel0fa-20&linkId=79148dece3d37d94714d3a5e3532692f&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
+        </div>
+
+        <div class="oferta">
+            <span class="etiquetaDescuento">CUÁDRUPLE 16"</span>
+            <h2>💻 FOPO Extensor de Pantalla Cuádruple 16" para Laptop</h2>
+            <p class="specs">Monitor IPS 16:10 Full HD • Conexión de un cable para 3 pantallas extra (laptops de 12" a 17.3").</p>
+            <p class="precio">💸 Referencia: US$ 499,99 <span>(Antes US$ 699,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0HN4N1V87/ref=cm_sw_r_as_gl_apa_gl_i_dl_R4E49P20KCNCBT0GRXQS?linkCode=ml1&tag=ofertasdel0fa-20&linkId=b04329f2565c7b9e3474ae6a72cf60ee&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
+        </div>
+
+        <div class="oferta">
+            <span class="etiquetaDescuento etiquetaOferta">-24% OFF</span>
+            <h2>💻 Maxfree P7 Extensor de Pantalla Triple 15.6" para Laptop</h2>
+            <p class="specs">Pantalla IPS dual plegable FHD • 2 puertos USB-C 3.1 y PD • Compatible con Windows y Mac (HDMI).</p>
+            <p class="precio">💸 Referencia: US$ 189,99 <span>(Antes US$ 249,99 • Sujeto a cambios y cargos de importación)</span></p>
+            <a href="https://www.amazon.com/dp/B0H6ZR2HQ4/ref=cm_sw_r_as_gl_apa_gl_i_dl_AJXSH8VG9MT80FPS7WKY?linkCode=ml1&tag=ofertasdel0fa-20&linkId=81aea9d45c3cebcc8a7eae9dc4b84edf&gaOptInStatus=true" class="boton" target="_blank" rel="sponsored noopener noreferrer">👉 Ver en Amazon</a>
+        </div>
+
         <!-- Aviso Afiliado -->
         <div class="aviso">
-            <p><strong>Aviso Afiliado:</strong> Como Amazon Associate, gano comisiones por compras calificadas realizadas a través de estos enlaces. El contador y partículas son estético; no garantiza que la oferta termine a medianoche ni que el stock se agote. Los precios y disponibilidad cambian sin previo aviso.</p>
+            <p><strong>Aviso de Afiliado:</strong> Como Amazon Associate, gano comisiones por compras calificadas realizadas a través de estos enlaces. Los precios mostrados son de referencia en dólares estadounidenses (USD) y no incluyen necesariamente cargos de envío internacional ni impuestos de importación. Precios, descuentos y disponibilidad cambian sin previo aviso en Amazon.com.</p>
         </div>
+
     </div>
-    <script>
-        function iniciarContador() {
-            const ahora = new Date();
-            const medianoche = new Date(ahora);
-            medianoche.setHours(24,0,0,0);
-            function actualizar() {
-                const ahora2 = new Date();
-                const restante = medianoche.getTime() - ahora2.getTime();
-                if(restante <=0) {
-                    document.getElementById("contador").innerText = "⏰ ¡La oferta terminó!";
-                    return;
-                }
-                const horas = Math.floor(restante/(1000*60*60));
-                const minutos = Math.floor((restante%(1000*60*60))/(1000*60));
-                const segundos = Math.floor((restante%(1000*60))/1000);
-                document.getElementById("contador").innerText = `⏱️ Quedan: ${horas.toString().padStart(2,'0')}:${minutos.toString().padStart(2,'0')}:${segundos.toString().padStart(2,'0')}`;
-            }
-            actualizar();
-            setInterval(actualizar,1000);
-        }
-        iniciarContador();
-    </script>
 </body>
 </html>
